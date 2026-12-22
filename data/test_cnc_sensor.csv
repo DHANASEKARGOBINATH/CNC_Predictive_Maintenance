@@ -1,0 +1,6 @@
+
+temperature_c,vibration_mm_s,spindle_load_pct,spindle_rpm,runtime_hours,tool_wear_min
+85,4.5,90,3000,15,450
+65,2.5,60,3000,12,250
+90,5.2,95,2500,20,480
+55,1.8,45,4000,8,100
